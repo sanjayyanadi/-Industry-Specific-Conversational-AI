@@ -1,0 +1,11 @@
+torch
+transformers>=4.46,<5
+peft
+accelerate
+datasets
+rouge-score
+bert-score
+pandas
+gradio
+python-docx
+python-pptx
