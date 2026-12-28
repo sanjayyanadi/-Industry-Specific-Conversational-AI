@@ -1,0 +1,25 @@
+topic_id,question,answer
+fees,What is the annual tuition fee?,"The annual tuition fee at Sample College is Rs 80,000."
+fees,How much is tuition per year?,"The annual tuition fee at Sample College is Rs 80,000."
+deadline,When is the last date to apply?,Applications to Sample College close on 30 June.
+deadline,What is the application deadline?,Applications to Sample College close on 30 June.
+hostel,Is hostel accommodation available?,"Sample College offers separate hostels on campus, allotted first come, first served."
+hostel,Can I stay on campus?,"Sample College offers separate hostels on campus, allotted first come, first served."
+docs,Which documents are needed for admission?,"Submit your mark sheets, transfer certificate, photo ID and two photographs."
+docs,What papers should I submit?,"Submit your mark sheets, transfer certificate, photo ID and two photographs."
+elig,What is the eligibility for BSc Computer Science?,You need Class 12 with Mathematics and at least 60 percent marks.
+elig,Who can apply for BSc CS?,You need Class 12 with Mathematics and at least 60 percent marks.
+scholar,Are scholarships offered?,Merit scholarships are offered to students scoring above 90 percent in Class 12.
+scholar,Is there any financial aid?,Merit scholarships are offered to students scoring above 90 percent in Class 12.
+mode,How do I apply?,"Fill in the online form, upload your documents and pay the application fee."
+mode,What is the application process?,"Fill in the online form, upload your documents and pay the application fee."
+appfee,What is the application fee?,The application fee is Rs 500 and is non-refundable.
+appfee,How much does the form cost?,The application fee is Rs 500 and is non-refundable.
+refund,Can I get a fee refund if I withdraw?,Tuition is refunded after a processing charge if you withdraw before classes begin.
+refund,What is the refund policy?,Tuition is refunded after a processing charge if you withdraw before classes begin.
+library,What are the library timings?,The library is open from 8 am to 8 pm on working days.
+library,When is the library open?,The library is open from 8 am to 8 pm on working days.
+placement,Does the college provide placement support?,The placement cell runs training sessions and campus interviews.
+placement,Is there a placement cell?,The placement cell runs training sessions and campus interviews.
+lateral,Is lateral entry available?,"Diploma holders may apply for second-year entry, subject to vacant seats."
+lateral,Can diploma holders join in second year?,"Diploma holders may apply for second-year entry, subject to vacant seats."
